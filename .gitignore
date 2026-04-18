@@ -1,0 +1,7 @@
+.env.example    
+.myenv
+.claude/
+graphify-out/
+skills/
+docs/
+
